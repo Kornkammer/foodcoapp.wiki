@@ -12,4 +12,4 @@ Da wir uns Schreibarbeit sparen möchten und sowieso eher von weniger Mitglieder
 
 Das folgende Handbuch zur _FoodCoApp_ soll sowohl als Nachschlagewerk, wenn in der Praxis nochmals Fragen auftauchen sollten, als auch als erste, initiale Einführung dienen. Von daher fangen wir zunächst damit an, ein Benutzerpasswort festzulegen und versetzen uns dann in die Lage, wie in der Realität ein Besuch in der FoodCoop ablaufen könnte. Wie überhaupt Mitgliedskonten angelegt werden können und das Bankkonto importiert werden kann, das finden wir unter den entsprechenden Wiki-Artikeln für fleißige FoodCoop-Menschen. 
 
-![Abbildung 1: Stardbildschirm vom Check Out](/home/simon/Dokumente/FoodCoop/App/Tuturial/Simple-user-interface/Screenshots/Abb1_Einleitung.png)
+![Abbildung 1: Stardbildschirm vom Check Out](https://raw.githubusercontent.com/orangeman/kornkammer/gh-pages/images/Abb1_Einleitung.png)
