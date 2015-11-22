@@ -1,0 +1,3 @@
+Um nun zu sehen, ob oder wie viel Guthaben auf Soeldis liegt, klicken wir am Startbildschirm auf _Kontoauszug_ und geben den soeben gesetzten PIN ein. Wir sehen, dass am 16.10. 90€ per Überweisung eingezahlt wurden (Abb. 6), was auch die einzige Transaktion bisher ist (Kontoinhaber wurde hierfür zensiert, Verwendungszweck wird angezeigt. Dazu [hier](/github.com/...) mehr). Angenommen den Fall, es wäre schon einmal eingekauft worden, kann frau*man sich mit einem Klick auf den entsprechenden Einkauf diesen im Detail ansehen. Klick auf den Pfeil ← oben links und wir kommen zurück zum Startbildschirm.
+
+![Abbildung 6: ein persönlicher Kontoauszug](https://github.com/orangeman/kornkammer/tree/gh-pages/images/Abb5_Account_bearbeiten.png)
