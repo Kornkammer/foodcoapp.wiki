@@ -2,11 +2,14 @@ Hier werden alle Wiki-Beiträge zur _FoodCoApp_ zusammengetragen und verlinkt. D
 
 #### Beiträge
 
-1. [Einleitung](/github.com/...)
-2. [Passwort setzen](/github.com/...)
-3. [Kontoauszug ansehen](/github.com/...)
-4. [Einzahlen](/github.com/...)
-5. [Kaufen](/github.com/...)
-6. [Bilanz](/github.com/...)
-7. [Verwendungszweck Konventionen](/github.com/...)
-8. [FAQ](/github.com/...)
+1. [Einleitung](https://github.com/orangeman/kornkammer/wiki/Einleitung-%28CO%29)
+2. [Passwort setzen](https://github.com/orangeman/kornkammer/wiki/Passwort-setzen-%28CO%29)
+3. [Kontoauszug ansehen](https://github.com/orangeman/kornkammer/wiki/Kontoauszug-ansehen-%28CO%29)
+4. [Einzahlen](https://github.com/orangeman/kornkammer/wiki/Einzahlen-%28CO%29)
+5. [Kaufen](https://github.com/orangeman/kornkammer/wiki/Kaufen-%28CO%29)
+6. [Bilanz](https://github.com/orangeman/kornkammer/wiki/Bilanz-%28CO-und-CI%29)
+7. [Verwendungszweck Konventionen](https://github.com/orangeman/kornkammer/wiki/Verwendungszweck-Konventionen)
+8. [Bankumsätze importieren](https://github.com/orangeman/kornkammer/wiki/Bankumsaetze-importieren-%28CI%29)
+9. [Lager auffüllen](https://github.com/orangeman/kornkammer/wiki/Lager-auff%C3%BCllen-%28CI%29)
+10. [Transaktionen importieren](https://github.com/orangeman/kornkammer/wiki/Transaktionen-importieren-%28CI%29)
+11. [FAQ](https://github.com/orangeman/kornkammer/wiki/FAQ)
