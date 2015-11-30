@@ -1,3 +1,3 @@
 Welcome to the kornkammer wiki!
 
-[https://github.com/orangeman/kornkammer/wiki/Inhaltsverzeichnis](Here) you get to the summary.
+[Here](https://github.com/orangeman/kornkammer/wiki/Inhaltsverzeichnis) you get to the summary.
