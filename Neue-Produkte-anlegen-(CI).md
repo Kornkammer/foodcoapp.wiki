@@ -6,14 +6,10 @@ Nun ziehen wir den Bildschirm von rechts nach links so oft, bis wir zu einer Pro
 Nun _longpress_ auf ein leeres Produktfeld. Auf _Baola Kirsch_ klicken, Produktname eingeben (Abb. 27). Mit _weiter_ den Preis für 1kg/1 Liter oder 1 Stück eingeben und rechts daneben eben die Einheit auswählen (Stück, Kilo oder Liter). 
 
 **Beachte**: Wenn der Kilopreis mehr als 2 Nachkommastellen hat, wenn man diesen genau ausrechnet, dann diesen auch so eingeben. Hier die Begründung anhand eines kleinen Rechenbeispiels:
-Eine neue Bestellung kostet insgesamt 440,84€ (incl. 7% Steuern) und setzt sich aus je 25kg Hasel- und Walnüssen und insgesamt 12€ Versand (zzgl. 7% Steuern) zusammen.
+Eine neue Bestellung kostet insgesamt 440,84€ (incl. 7% Steuern) und setzt sich aus je 20kg Hasel- und Walnüssen und insgesamt 12€ Versand (zzgl. 7% Steuern) zusammen.
 __________________
-Preis/kg (netto)     Produkt    Steuersatz     Preis/kg (brutto)     Preis gesamt
-14€                Haselnüsse      7%            14,98€               299,60€
-7€                 Walnüsse        7%            6,42€                128,40€
-12€ (gesamt)       Versand         7%            12,84€               12,84€
-__________________________________________________________________________________
-                                                                      440,84€
+![Abbildung28_Rechenbeispiel](Abb28)
+_________________
 Um keinen Verlust zu machen, schlagen wir die Versandkosten auf den Produktpreis drauf. 
 12,84€/2 = 6,42€
 --> pro Kilo Nuss kommen nochmal dazu: 6,42€/20 = 0,321€
