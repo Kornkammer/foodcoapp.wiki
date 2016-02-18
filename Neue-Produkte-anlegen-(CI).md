@@ -1,14 +1,16 @@
 Dieser Artikel befasst sich mit dem Thema, wie wir neue Produkte anlegen.
 Hierzu benötigen wir das Power-User-Interface (Check-In - CI). Dorthin gelangen wir über den Startbildschirm, indem wir _Kaufen_ und _Bilanz_ gleichzeitig drücken.
 
-Nun ziehen wir den Bildschirm von rechts nach links so oft, bis wir zu einer Produktübersicht kommen, wo es noch freie Produktfelder gibt (Abb. 26).
+Nun ziehen wir den Bildschirm von rechts nach links so oft, bis wir zu einer Produktübersicht kommen, wo es noch freie Produktfelder gibt.
+![Abbildung 26](https://raw.githubusercontent.com/orangeman/kornkammer/gh-pages/images/Abb26_leere_Produktfelder.png)
 
-Nun _longpress_ auf ein leeres Produktfeld. Auf _Baola Kirsch_ klicken, Produktname eingeben (Abb. 27). Mit _weiter_ den Preis für 1kg/1 Liter oder 1 Stück eingeben und rechts daneben eben die Einheit auswählen (Stück, Kilo oder Liter). 
+Nun _longpress_ auf ein leeres Produktfeld. Auf _Baola Kirsch_ klicken, Produktname eingeben. Mit _weiter_ den Preis für 1kg/1 Liter oder 1 Stück eingeben und rechts daneben eben die Einheit auswählen (Stück, Kilo oder Liter). 
+![Abbildung 27](https://raw.githubusercontent.com/orangeman/kornkammer/gh-pages/images/Abb27_Produkt_anlegen.png)
 
 **Beachte**: Wenn der Kilopreis mehr als 2 Nachkommastellen hat, wenn man diesen genau ausrechnet, dann diesen auch so eingeben. Hier die Begründung anhand eines kleinen Rechenbeispiels:
 Eine neue Bestellung kostet insgesamt 440,84€ (incl. 7% Steuern) und setzt sich aus je 20kg Hasel- und Walnüssen und insgesamt 12€ Versand (zzgl. 7% Steuern) zusammen.
 __________________
-![Abbildung28_Rechenbeispiel](Abb28)
+![Abbildung 28](https://raw.githubusercontent.com/orangeman/kornkammer/gh-pages/images/Abb28_Rechenbeispiel.png)
 _________________
 Um keinen Verlust zu machen, schlagen wir die Versandkosten auf den Produktpreis drauf. 
 12,84€/2 = 6,42€
